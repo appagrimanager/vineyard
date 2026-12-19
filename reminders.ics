@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vineyard Manager//Reminders//MR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vineyard रिमाइंडर
+BEGIN:VEVENT
+UID:vm-evening-reminder@appagrimanager.github.io
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T153000Z
+DTEND:20261219T154500Z
+RRULE:FREQ=DAILY
+SUMMARY:🌙 Vineyard: आजच्या नोंदी करा
+DESCRIPTION:पूर्ण कामे\, मजूर हजेरी\, 
+ पेमेंट\, साठा खरेदी आणि इतर ख
+ र्च नोंदवा.\nhttps://appagrimanager.github.io/vineyard/
+URL:https://appagrimanager.github.io/vineyard/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आजच्या नोंदी करा
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vm-morning-reminder@appagrimanager.github.io
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T014500Z
+RRULE:FREQ=DAILY
+SUMMARY:🌿 Vineyard: आजची कामे पहा
+DESCRIPTION:आजची नियोजित कामे पहा.\nhtt
+ ps://appagrimanager.github.io/vineyard/
+URL:https://appagrimanager.github.io/vineyard/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आजची कामे पहा
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
